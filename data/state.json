@@ -53,7 +53,7 @@
     }
   },
   "mkt": {
-    "asOf": "2026-12-11T06:46:53Z",
+    "asOf": "2026-12-11T07:11:51Z",
     "session": "close",
     "maAsOf": "2026-10-24",
     "s150AsOf": "2026-10-24",
@@ -298,8 +298,8 @@
       ]
     },
     "targetsAsOf": "2026-10-24",
-    "lastAttemptAt": "2026-12-11T06:46:53Z",
-    "lastSuccessAt": "2026-12-11T06:46:53Z"
+    "lastAttemptAt": "2026-12-11T07:11:51Z",
+    "lastSuccessAt": "2026-12-11T07:11:51Z"
   },
   "closes": {
     "NBIS": {
